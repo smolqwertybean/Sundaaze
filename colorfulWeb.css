@@ -1,0 +1,315 @@
+ /* CSS Reset and Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+
+/* 1. Header and Navigation */
+        .logo{
+            height: 40px;
+            width: 40px;
+        }
+        .main-header .container .logo-group{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+         }
+         .logo-text {
+            font-size: 2.0rem;
+            color: #fefefe;
+            font-family: "Playwrite NO", cursive;
+            font-optical-sizing: auto;
+            font-weight: 700;
+            font-style: normal;
+                text-shadow: 0 0 2px #fff700,
+                            0 0 4px #ffee00,
+                            0 0 6px #ffcc00,
+                            0 0 10px #ffbb00,
+                            0 0 15px #ff9900,
+                            0 0 25px #ff6600;
+            
+        }
+        .main-header {
+            background-color: #5fc6cb;
+            padding: 5px 0;
+            position: sticky;
+            top:0;
+            z-index: 100;
+        }
+
+        .main-header .container {
+            display: flex;
+            align-items: center;      /* vertically centers logo + nav */
+            justify-content: space-between;
+            }
+        
+
+        .main-header nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: right;  
+            gap: 10px;          
+          }
+
+        .main-header nav ul li a {
+            color: #f8fb53;
+            padding: 5px 12px;
+            display: block;
+            text-decoration: none;
+            font-weight: bold;
+            line-height: 1;
+          }
+
+        .main-header nav ul li a::before
+        .main-header nav ul li a::after{
+            content: "";
+            position: absolute;
+            z-index: -1; 
+            border-radius: 3rem;
+        }
+    
+        .main-header nav ul li a:hover{
+            border-radius: 12px;   /* ← soft rounded corners */
+            transition: 0.3s ease;
+            color: #368084;
+            background: #f8fb53;
+            box-shadow: 0 0 5px #E3963E, 
+                        0 0 25px #E3963E, 
+                        0 0 50px #E3963E, 
+                        0 0 200px #E3963E;
+           
+            }
+
+/* 2. Hero Section */
+        .hero {
+            background-color: black;
+            color: white;
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: right;
+            align-items: right;
+            text-align: right;
+            padding: 40px 20px;
+            background-image: url(BGbeach.jpg);   
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+            background-size: cover;
+        }
+
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            margin-bottom: 15px;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            font-family: "Lobster", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            text-shadow: 
+                0 0 10px #ff4eb5,
+                0 0 20px #ff4eb5,
+                0 0 30px #b845ff,
+                0 0 40px #6a4eff,
+                0 0 50px #4eb6ff;
+        }
+
+        .hero p { /*GroupSelector*/
+            font-size: 20px;
+            margin-bottom: 30px;
+            font-family: "Momo Signature", cursive;
+            font-weight: 400;
+            font-style: normal;
+            text-shadow: 
+                0 0 10px #ff4eb5,
+                0 0 20px #ff4eb5,
+                0 0 30px #b845ff,
+                0 0 40px #6a4eff,
+                0 0 50px #4eb6ff;
+        }
+
+
+        .cta-button {
+            display: inline-block;
+            background-color: black;
+            color: white;
+            padding: 15px 35px;
+            border-radius: 50px; /*Oval button*/
+            font-weight: bold;
+            font-size: 18px;
+            letter-spacing: 1px;
+            box-shadow: 0 5px 15px yellow;
+            text-decoration: none;
+           font-family: "Leckerli One", cursive;
+            font-weight: 400;
+            font-style: normal;
+
+        }
+
+/* 3. Content Sections */
+        .content-section {
+            padding: 80px 0;
+            background-image: url(BGtwo.png);   
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+            background-size: cover;
+        }
+
+        .content-section{
+            background-color: #FFC0CB; /* Light gray for contrast */
+            
+        }
+
+        .content-section h2 {
+            font-size: 40px;
+            margin-bottom: 40px;
+            text-align: center;
+            font-family: "Momo Signature", cursive;
+            font-weight: 400;
+            font-style: normal;
+            color: white;
+        /*Text Outline*/
+            text-shadow: 
+                -2px -2px 0 black,
+                 2px -2px 0 black,
+                -2px  2px 0 black,
+                 2px  2px 0 black;
+        }
+
+/* Events Cards */
+        .event-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+            width: 100%;
+            padding: 20px 0;
+        }
+
+        .card {
+            background-color:#ff7ebe;
+            border-radius: 12px;
+            box-shadow: 0 8px 15px rgb(189, 5, 97);
+            padding: 30px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: inline-block;
+        }
+
+        .ice-cream-menu img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+            background: #ffc1e6;
+            text-decoration: none;
+        }
+        .card a{
+            text-decoration: none;
+        }
+
+        .card h3{
+            font-size: 2.0rem;
+            margin-bottom: 10px;
+            color: hwb(189 85% 9%);
+            font-family: "Leckerli One", cursive;
+            font-weight: 400;
+            font-style: normal;
+        
+        }
+
+        .card p {
+            color: hwb(189 85% 9%);
+            font-family: "Playwrite NO", cursive;
+            font-optical-sizing: auto;
+            font-weight: 700;
+            font-style: normal;
+            
+        }
+
+        .card:hover h3,
+        .card:hover p {
+            text-decoration: none;
+            color: #ff66b2;
+        }
+        
+/* Registration Form */
+        .form-section {
+            background-color:#68cdd2;
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+         
+        }
+
+        .form-section form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-section label {
+            margin-top: 15px;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: black;
+        }
+
+        .form-section input[type="text"],
+        .form-section input[type="email"],
+        .form-section select {
+            padding: 12px;
+            border: 1px solid #000000;
+            border-radius: 6px;
+            font-size: 1rem;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+        
+        .form-section .cta-button {
+            margin-top: 30px;
+            align-self: stretch; /* Make button full width */
+            padding: 15px;
+             box-shadow: 0 5px 15px #b845ff;
+        }
+
+/* 4. Footer */
+        footer {
+            background-color: black;
+            color: black;
+            text-align: center;
+            padding: 30px 20px;
+            background-image: url(BGbeach.jpg);   
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+            background-size: cover;
+        }
+
+        .social-links {
+            margin-top: 15px;
+        }
+
+        .social-links a {
+            color: rgb(234, 228, 228);
+            margin: 0 10px;
+            font-size: 1.2rem;
+            transition: color 0.3s;
+        }

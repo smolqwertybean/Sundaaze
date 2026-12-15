@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!--Tab Name-->
+    <title>Sundaaze</title>
+<!--Tab Icon-->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+<!--Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!--Nav Fonts-->
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+NO:wght@100..400&display=swap" rel="stylesheet">
+<!--First-page Fonts-->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lobster&family=Rubik+Bubbles&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Momo+Signature&display=swap" rel="stylesheet">
+<!--Section Header Fonts-->
+    <link href="https://fonts.googleapis.com/css2?family=Leckerli+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="colorfulWeb.css">
+</head>
+<body>
+    <!-- 1. Header (Sticky Navigation) -->
+    <header class="main-header">
+
+        <div class="container">
+            <div class = "logo-group">
+                <img src = "cherry.png" class="logo"> 
+                <p class = "logo-text">Sundaaze</p>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="#home">HOME</a></li>
+                    <li><a href="#category">CATEGORY</a></li>
+                    <li><a href="#registration">REGISTRATION</a></li>
+                    <li><a href="#contacts">CONTACT US</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section or Featured -->
+    <section id = "home" class="hero">
+        <div class="container">
+            <h1>Welcome to the Sundae Beach!</h1>
+            <p>Come over, and dazee under the summer sun!</p>
+            <a href="#category" class="cta-button">Order now!</a>
+        </div>
+    </section>
+
+    <!-- 3. categories -->
+    <section  id = "category" class="content-section">
+        <div class="container">
+            <h2>۶۟ৎ Pick Your Desired Dessert</h2>
+            <div class = "scroll-row">
+            <div class="event-cards">   
+                <!-- Event Card 1 -->
+                <a href = "#registration">  
+                <div class="card">
+                    <div class="ice-cream-menu">
+                        <img src = "single.png"> 
+                    </div> 
+                    <h3> Diet Sundae </h3>
+                    <p>Cheat day but your cutting low on carbs. This is a good choice for you!</p>
+                </div>
+                </a>
+
+                <!-- Event Card 2 -->
+                <a href = "#registration">
+                <div class="card">
+                   <div class="ice-cream-menu">
+                        <img src = "double.png"> 
+                    </div> 
+                    <h3>Double Scoops</h3>
+                    <p> Budget-friendly price yet every bite brings satisfaction</p>
+                </div>
+                </a>
+
+                <!-- Event Card 3 -->
+                 <a href = "#registration">
+                <div class="card">
+                    <div class="ice-cream-menu">
+                        <img src = "napolean.png"> 
+                    </div> 
+                    <h3>Neapolitan </h3>
+                    <p>Classic sundae that can be seen in cartoon series!</p>
+                </div>
+                </a>
+
+                <!-- Event Card 4 -->
+                 <a href = "#registration">
+                <div class="card">
+                    <div class="ice-cream-menu">
+                        <img src = "halloween.png">
+                    </div>
+                    <h3>Halloween</h3>
+                    <p>Want to feel frightened? Take this sundae to frighten up your blood sugar!</p>
+                </div>
+                </a>
+
+                <!-- Event Card 5-->
+                 <a href = "#registration">
+                <div class="card">
+                    <div class="ice-cream-menu">
+                        <img src = "PENK.png">
+                    </div><h3>Coquette Cream</h3>
+                    <p>Feel the charm of this delightful sundae, perfect for those who love a touch of elegance in their dessert.</p>
+                </div>
+                </a>
+
+                <!-- Event Card 6-->
+                <a href = "#registration">
+                <div class="card">
+                    <div class="ice-cream-menu">
+                        <img src = "patriotism.png">
+                    </div><h3>America</h3>
+                    <p>Do you want to taste the feeling of liberty that only a few privileged individuals can taste?</p>
+                </div>
+                </a>
+
+                <!-- Event Card 7-->
+                <a href = "#registration">
+                <div class="card">
+                    <div class="ice-cream-menu">
+                        <img src = "peeps.png">
+                    </div><h3>Tie-dye Peeps</h3>
+                    <p>Vibrant and colorful, these peeps bring a fun twist to your eating experience.</p>
+                </div>
+                </a>
+
+                <!-- Event Card 8-->
+                <a href = "#registration">
+                <div class="card">
+                    <div class="ice-cream-menu">
+                        <img src = "gothRainbow.png">
+                    </div><h3>Rainbow Goth</h3>
+                    <p>Indulge in a unique blend of dark and vibrant flavors that challenge the ordinary.</p>
+                </div>
+                </a>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- 4. Registration -->
+    <section id = "registration" class="content-section">
+        <div class="container">
+            <h2>۶۟ৎ Secure Your Spot</h2>
+            <div class="form-section">
+                <form onsubmit="alert('Thank you for registering! We will contact you soon.'); return false;">
+                    <label for="team-name">Address:</label>
+                    <input type="text" id="team-name" name="team-name" required>
+
+                    <label for="lead-email">Phone Number:</label>
+                    <input type="tel" id="lead-email" name="lead-email" required>
+                    
+                    <label for="event-select">Category:</label>
+                    <select id="event-select" name="event-select" required>
+                        <option value="">-- Choose your event --</option>
+                        <option value="Web-Design">Web Design</option>
+                        <option value="Quiz-Bee">Quiz Bee</option>
+                        <option value="Networking">Networking</option>
+                        <option value="Cyber">Cybersecurity</option>
+                        <option value="java">Java Programming</option>
+                    </select>
+
+                    <button type="submit" class="cta-button">Confirm Registration</button>
+                </form>
+                <small style="display: block; text-align: center; margin-top: 15px; color: #6c757d;">Limited spots available. Register by November 15th!</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. CONTACTS -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 smolqwertybean </p>
+            <div class="social-links">
+                <a href="#contact">Contact</a>
+                |
+                <a href="#privacy">Privacy Policy</a>
+                |
+                <a href="https://www.google.com" target="_blank">Facebook</a>
+                |
+                <a href="https://www.google.com" target="_blank">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
