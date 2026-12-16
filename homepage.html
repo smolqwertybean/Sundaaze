@@ -56,7 +56,7 @@
             <div class = "scroll-row">
             <div class="event-cards">   
                 <!-- Event Card 1 -->
-                <a href = "#registration">  
+                <a href = "#registration" data-flavor="Single">
                 <div class="card">
                     <div class="ice-cream-menu">
                         <img src = "single.png"> 
@@ -67,7 +67,7 @@
                 </a>
 
                 <!-- Event Card 2 -->
-                <a href = "#registration">
+                <a href = "#registration" data-flavor="Double">
                 <div class="card">
                    <div class="ice-cream-menu">
                         <img src = "double.png"> 
@@ -78,7 +78,7 @@
                 </a>
 
                 <!-- Event Card 3 -->
-                 <a href = "#registration">
+                 <a href = "#registration" data-flavor="Neapolitan">
                 <div class="card">
                     <div class="ice-cream-menu">
                         <img src = "napolean.png"> 
@@ -89,7 +89,7 @@
                 </a>
 
                 <!-- Event Card 4 -->
-                 <a href = "#registration">
+                 <a href = "#registration" data-flavor="Halloween">
                 <div class="card">
                     <div class="ice-cream-menu">
                         <img src = "cookiesncream.png">
@@ -100,7 +100,7 @@
                 </a>
 
                 <!-- Event Card 5-->
-                 <a href = "#registration">
+                 <a href = "#registration" data-flavor="Coquette">
                 <div class="card">
                     <div class="ice-cream-menu">
                         <img src = "PENK.png">
@@ -110,7 +110,7 @@
                 </a>
 
                 <!-- Event Card 6-->
-                <a href = "#registration">
+                <a href = "#registration" data-flavor="Patriotism">
                 <div class="card">
                     <div class="ice-cream-menu">
                         <img src = "patriotism.png">
@@ -120,7 +120,7 @@
                 </a>
 
                 <!-- Event Card 7-->
-                <a href = "#registration">
+                <a href = "#registration" data-flavor="Peeps">
                 <div class="card">
                     <div class="ice-cream-menu">
                         <img src = "peeps.png">
@@ -130,7 +130,7 @@
                 </a>
 
                 <!-- Event Card 8-->
-                <a href = "#registration">
+                <a href = "#registration" data-flavor="Goth">
                 <div class="card">
                     <div class="ice-cream-menu">
                         <img src = "gothRainbow.png">
@@ -156,14 +156,17 @@
                     <label for="lead-email">Phone Number:</label>
                     <input type="tel" id="lead-email" name="lead-email" required>
                     
-                    <label for="event-select">Category:</label>
+                    <label for="event-select">Flavour:</label>
                     <select id="event-select" name="event-select" required>
-                        <option value="">-- Choose your event --</option>
-                        <option value="Web-Design">Web Design</option>
-                        <option value="Quiz-Bee">Quiz Bee</option>
-                        <option value="Networking">Networking</option>
-                        <option value="Cyber">Cybersecurity</option>
-                        <option value="java">Java Programming</option>
+                        <option value="">-- Choose your flavour --</option>
+                        <option value="Single">Diet Sundae</option>
+                        <option value="Double">Double Scoops</option>
+                        <option value="Neapolitan">Neapolitan</option>
+                        <option value="Halloween">Halloween</option>
+                        <option value="Coquette">Coquette Cream</option>
+                        <option value="Patriotism">America</option>
+                        <option value="Peeps">Tie-dye Peeps</option>
+                        <option value="Goth">Rainbow Goth</option>
                     </select>
 
                     <button type="submit" class="cta-button">Confirm Registration</button>
@@ -188,5 +191,16 @@
             </div>
         </div>
     </footer>
+
+    <script>
+        const flavorSelect = document.getElementById('event-select');
+
+        document.querySelectorAll('.event-cards a[data-flavor]').forEach((cardLink) => {
+            cardLink.addEventListener('click', () => {
+                flavorSelect.value = cardLink.dataset.flavor;
+            });
+        });
+    </script>
+    
 </body>
 </html>
